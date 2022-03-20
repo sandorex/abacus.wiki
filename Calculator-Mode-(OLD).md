@@ -1,4 +1,6 @@
 ## Abacus Calculator Mode
+> **NOTE:** this was the old plan and may be implemented in the future but for now im going to only do partial mode as i cannot figure out how to stop IPython from transforming every single line of code as that breaks sympy `auto_symbols` and `auto_integer`, is there a way to run the transformation last? i do not know atm
+
 Calculator mode is optional syntax sugar for the IPython interface
 
 I am making doing math easier by making two modes (three if you include pure IPython):
